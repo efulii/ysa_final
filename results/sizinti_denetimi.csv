@@ -1,0 +1,12 @@
+ne_zaman,kontrol,gecti
+Eğitimden önce,cnt'nin bileşenleri casual/registered ve instant çıkarıldı,True
+Eğitimden önce,Grup hedef saatine göre; doğrulama/test için t ≥ B−1,True
+Eğitimden önce,Her pencerenin son gözlemi (t) hedeften (t+h) önce,True
+Eğitimden önce,Eksik girdiler yalnız ileri dolduruldu; geriye doldurma/enterpolasyon yok,True
+Eğitimden önce,Hedefi eksik saat puanlanmadı (hedefler yalnız gözlenen saatler),True
+Eğitimden önce,Z-skor ortalama/sapma yalnız eğitim dönemi cnt değerlerinden,True
+Eğitimden önce,Gecikmeler satır değil saat indeksi üzerinden,True
+Eğitimden önce,Hedef saatin hava durumu girdide yok (yalnız geçmiş cnt + takvim),True
+Eğitimden önce,3C'de aradaki 23 saatin gerçek değerleri girdide yok (pencere t'de biter),True
+Eğitimden önce,Rastgele bölme yok; zaman sırası korundu,True
+Eğitimden önce,Yardımcı defter çizelgesiyle birebir aynı,True

@@ -1,0 +1,19 @@
+# Soru 3 bağımlılıkları (bu sürümlerle sınandı; Python 3.13, CPU)
+numpy==2.5.3
+pandas==3.0.5
+scikit-learn==1.10.0
+torch==2.16.0
+statsmodels==0.15.0
+shap==0.54.1
+matplotlib==3.11.2
+scipy==1.18.1
+joblib==1.6.0
+psutil==7.2.2
+nbformat==5.11.1
+nbconvert==7.18.0
+ipykernel==7.4.0
+
+# Hazır (foundation) modeller: ağırlıklar ilk çalıştırmada Hugging Face'ten indirilir
+tabpfn==10.5.0
+tabicl==2.2.1
+chronos-forecasting==3.0.0

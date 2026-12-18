@@ -1,0 +1,9 @@
+,neden
+3A_TabPFN,"TabPFN kurulamadı/ağırlık indirilemedi: Failed to download model to /root/.cache/tabpfn/tabpfn-v2-regressor.ckpt!
+
+For offline usage, please download the model manually from:
+https://huggingface.co/Prior-Labs/TabPFN-v2-reg/resolve/main/tabpfn-v2-regressor.ckpt
+
+Then place it at: /root/.cache/tabpfn/tabpfn-v2-regressor.ckpt"
+3A_TabICL,TabICL kurulamadı/ağırlık indirilemedi: 403 Forbidden (agent proxy: no rule or network setting allows this host)
+3A_Chronos2,Chronos-2 ağırlıkları yüklenemedi: 403 Forbidden (agent proxy: no rule or network setting allows this host)

@@ -1,0 +1,20 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.18.44-fc-v2836-x86_64-with-glibc2.39",
+  "islemci": "Intel(R) Xeon(R) Processor @ 2.10GHz",
+  "cekirdek": 4,
+  "gpu": "yok (CPU)",
+  "sayisal_hassasiyet": "float32 (torch), float64 (scikit-learn)",
+  "surumler": {
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "scikit-learn": "1.10.0",
+    "torch": "2.16.0",
+    "statsmodels": "0.15.0",
+    "shap": "0.54.1",
+    "matplotlib": "3.11.2",
+    "tabpfn": "10.5.0",
+    "tabicl": "2.2.1",
+    "chronos-forecasting": "3.0.0"
+  }
+}

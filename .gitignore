@@ -1,0 +1,9 @@
+# Veri arşivleri açık depoya yüklenmez (yönerge, Akademik sorumluluk)
+data/
+*.zip
+hour.csv
+day.csv
+# Büyük model önbelleği (main.ipynb yeniden üretir)
+models/cache/
+__pycache__/
+.ipynb_checkpoints/

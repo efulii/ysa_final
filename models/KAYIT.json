@@ -1,0 +1,15 @@
+{
+ "kaydedilen": [
+  "3A_GRU_ham_s123.pt",
+  "3A_KAN_ham_s2026.pt",
+  "3B_GRU_ham_s2026.pt",
+  "3B_KAN_ham_s2026.pt",
+  "3C_GRU_ham_s2026.pt",
+  "3C_KAN_ham_s123.pt"
+ ],
+ "not_": "Büyük Random Forest dosyaları kaydedilmedi; models/cache/ veya main.ipynb aynı tohumla yeniden üretir.",
+ "olcek": {
+  "mu": 167.71345074213642,
+  "sd": 160.77930558620048
+ }
+}

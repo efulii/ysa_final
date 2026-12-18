@@ -1,0 +1,63 @@
+{
+  "proje": "YSA Final - Soru 3: Saatlik bisiklet talebi tahmini (UCI Bike Sharing, hour.csv)",
+  "veri": {
+    "dosya": "data/hour.csv",
+    "kaynak": "https://archive.ics.uci.edu/static/public/275/bike+sharing+dataset.zip",
+    "baslangic": "2011-01-01 00:00",
+    "dogrulama_baslangic": "2012-07-01 00:00",
+    "test_baslangic": "2012-10-01 00:00",
+    "bitis": "2013-01-01 00:00",
+    "hedef": "cnt",
+    "cikarilan_sutunlar": ["casual", "registered", "instant"],
+    "beklenen_gozlem": 17379,
+    "beklenen_eksik_saat": 165
+  },
+  "senaryolar": {
+    "3A": {"W": 24, "h": 1, "beklenen": [12979, 2208, 2168]},
+    "3B": {"W": 168, "h": 1, "beklenen": [12842, 2208, 2168]},
+    "3C": {"W": 168, "h": 24, "beklenen": [12819, 2185, 2145]}
+  },
+  "ortak_hedef_beklenen": {"val": 2185, "test": 2145},
+  "tohumlar": [42, 123, 2026],
+  "egitim": {
+    "optimizer": "Adam", "lr": 0.001, "batch": 64, "kayip": "MSE",
+    "max_epoch": 30, "sabir": 5, "erken_durdurma_olcutu": "dogrulama MAE (orijinal birim)",
+    "olcekleme": "z-skor, parametreler yalniz egitim donemindeki cnt degerlerinden"
+  },
+  "modeller": {
+    "referans": {"son_gozlem": "y(t)", "mevsimsel_naive": "y(t+h-24)"},
+    "klasik": {
+      "LinearRegression": {"tur": "en kucuk kareler"},
+      "SVR": {"kernel": "rbf", "C": 1.0, "epsilon": 0.1, "gamma": "scale"},
+      "RandomForest": {"n_estimators": 200}
+    },
+    "sinir_agi": {
+      "MLP": {"gizli": [128, 64]},
+      "CNN1D": {"kanallar": [32, 64], "kernel": 3},
+      "LSTM": {"gizli": 64, "katman": 1},
+      "GRU": {"gizli": 64, "katman": 1}
+    },
+    "guncel": {
+      "KAN": {"gizli": 16, "grid": 5, "spline_derecesi": 3, "not": "sifirdan egitilir"},
+      "TabPFN": {"paket": "tabpfn", "surum": "ModelVersion.V2 (TabPFN v2 regresyon)", "checkpoint": "Prior-Labs/TabPFN-v2-reg (tabpfn-v2-regressor.ckpt)", "baglam_ust_sinir": 10000, "n_estimators": 8, "random_state": 42},
+      "TabICL": {"paket": "tabicl", "checkpoint": "TabICL v2 regresyon (paketin varsayilan regresyon checkpoint'i)", "baglam_ust_sinir": 10000, "random_state": 42},
+      "Chronos2": {"paket": "chronos-forecasting", "checkpoint": "amazon/chronos-2", "nicelik": 0.5, "baglam": "yalniz W saatlik pencere (t aninda biter)"}
+    }
+  },
+  "gruplar": {
+    "klasik": ["LinearRegression", "SVR", "RandomForest"],
+    "sinir_agi": ["MLP", "CNN1D", "LSTM", "GRU"],
+    "guncel": ["KAN", "TabPFN", "TabICL", "Chronos2"]
+  },
+  "secim": "3A dogrulama MAE; cok tohumlu modellerde tohum medyani",
+  "xai": {
+    "hedef_secim_tohumu": 2026, "ay_basina_yogun": 8, "ay_basina_diger": 8, "yogun_aralik": "08:00-19:59",
+    "bloklar": {"son_6_saat": [-5, 0], "onceki_gun_ayni_saat": [-26, -21], "en_eski_6_saat": [-167, -162]},
+    "rastgele_kontrol_tekrar": 30,
+    "permutasyon_tekrar": 10, "permutasyon_grup_boyu": 6,
+    "ig_adim": 64,
+    "shap_arka_plan": 200
+  },
+  "dayaniklilik": {"tohum": 2026, "eksik_oran": [0.05, 0.10], "gurultu_oran": [0.05, 0.10]},
+  "gecikme_olcumu": {"batch": 64, "isinma": 10, "tekrar": 100}
+}

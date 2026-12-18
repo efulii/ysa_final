@@ -1,0 +1,2 @@
+model,rastgele_tekrar,rastgele_MAE_artisi_ort,rastgele_MAE_artisi_std,rastgele_mutlak_degisim_ort,en_etkili_blok,en_etkili_MAE_artisi,fark_en_etkili_eksi_rastgele,rastgele_ustu_tekrar_orani
+RandomForest-zengin,30,0.44410416666665886,0.5300111362112128,1.8415833333333356,son_6_saat,42.51781249999998,42.073708333333315,0.0

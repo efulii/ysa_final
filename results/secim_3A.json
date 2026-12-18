@@ -1,0 +1,71 @@
+{
+  "olcut": "3A doğrulama MAE (tohum medyanı)",
+  "temsilciler": {
+    "klasik": "RandomForest",
+    "sinir_agi": "GRU",
+    "guncel": "KAN"
+  },
+  "tablo": [
+    {
+      "grup": "guncel",
+      "model": "KAN",
+      "MAE_medyan": 34.48211347516242,
+      "kosu": 3
+    },
+    {
+      "grup": "klasik",
+      "model": "RandomForest",
+      "MAE_medyan": 35.36723278985509,
+      "kosu": 3
+    },
+    {
+      "grup": "klasik",
+      "model": "SVR",
+      "MAE_medyan": 36.49410273354021,
+      "kosu": 1
+    },
+    {
+      "grup": "klasik",
+      "model": "LinearRegression",
+      "MAE_medyan": 58.18629081729443,
+      "kosu": 1
+    },
+    {
+      "grup": "referans",
+      "model": "SeasonalNaive",
+      "MAE_medyan": 83.69202898550725,
+      "kosu": 1
+    },
+    {
+      "grup": "referans",
+      "model": "LastValue",
+      "MAE_medyan": 95.18070652173913,
+      "kosu": 1
+    },
+    {
+      "grup": "sinir_agi",
+      "model": "GRU",
+      "MAE_medyan": 31.06402305484027,
+      "kosu": 3
+    },
+    {
+      "grup": "sinir_agi",
+      "model": "MLP",
+      "MAE_medyan": 31.66077659425438,
+      "kosu": 3
+    },
+    {
+      "grup": "sinir_agi",
+      "model": "LSTM",
+      "MAE_medyan": 31.956542759256013,
+      "kosu": 3
+    },
+    {
+      "grup": "sinir_agi",
+      "model": "CNN1D",
+      "MAE_medyan": 36.72621169915669,
+      "kosu": 3
+    }
+  ],
+  "zaman": "2026-12-18T13:39:27.091282+00:00"
+}
