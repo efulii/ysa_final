@@ -1,6 +1,6 @@
 # YSA Final Projesi • Soru 3: Saatlik bisiklet talebi tahmini
 
-**Öğrenci:** Elif Öztürk • **Öğrenci no:** `OgrenciNo` (klasör adını ve bu satırı teslimden önce güncelleyiniz)
+**Öğrenci:** Elif Öztürk • **Öğrenci no:** 244329059
 
 UCI Bike Sharing `hour.csv` verisinde `cnt` değişkeni, saat *t* kapandığında elde bulunan geçmiş talep ile
 bir saat sonrası (3A: 24 saatlik geçmiş, 3B: 168 saatlik geçmiş) ve 24 saat sonrası (3C: 168 saatlik geçmiş) için tahmin edilir.

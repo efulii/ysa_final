@@ -1,7 +1,7 @@
 ---
 title: "Saatlik Bisiklet Talebinin Derin Öğrenme ve Güncel Modellerle Tahmini: Pencere, Ufuk ve Açıklanabilirlik"
 subtitle: "Yapay Sinir Ağları Yüksek Lisans Final Projesi • Soru 3"
-author: "Elif Öztürk • Öğrenci no: OgrenciNo"
+author: "Elif Öztürk • Öğrenci no: 244329059"
 date: "2026–2027 Güz"
 lang: tr
 ---
@@ -9,7 +9,7 @@ lang: tr
 > **Taslak notu (teslimden önce silinecek):** Bu taslaktaki bütün sayılar `results/` klasöründeki dosyalardan otomatik
 > alınmıştır. TabPFN v2, TabICL v2 ve Chronos-2 bu ortamda ağırlık indirilemediği için çalıştırılamadı. Bu modelleri Colab'da
 > çalıştırırsanız 3A tablosu, güncel grup temsilcisi ve buna bağlı 3B/3C, XAI ve dayanıklılık sonuçları değişebilir; o durumda
-> tablolar ve yorumlar güncellenmelidir. Öğrenci numarasını kapakta ve klasör adında doldurunuz.
+> tablolar ve yorumlar güncellenmelidir. 
 
 # 1. Amaç
 
